@@ -532,6 +532,27 @@
                 margin-top: 0.5rem;
             }
         }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 12px;
+        }
     </style>
 </head>
 <body>
@@ -543,6 +564,7 @@
             <li><a href="#features">Features</a></li>
             <li><a href="#specs">Specs</a></li>
             <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#demo">Demo</a></li>
             <li><a href="#team">Team</a></li>
         </ul>
     </nav>
@@ -641,7 +663,7 @@
             <table class="specs-table">
                 <tr>
                     <th>Sensors</th>
-                    <td>Time-of-Flight distance, 9-DOF IMU (accelerometer, gyroscope, magnetometer), temperature</td>
+                    <td>VL53L0 Time-of-Flight distance, MPU9265 9-DOF IMU (accelerometer, gyroscope, magnetometer), temperature</td>
                 </tr>
                 <tr>
                     <th>Connectivity</th>
@@ -711,6 +733,19 @@
         </div>
     </section>
 
+    <!-- Demo -->
+    <section id="demo">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Live Demo</h2>
+            </div>
+            <div class="video-wrapper">
+                <!-- Replace the src below with your YouTube embed URL, e.g. https://www.youtube.com/embed/VIDEO_ID -->
+                <iframe src="https://www.youtube.com/embed/" title="ChairAware Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
     <!-- Team -->
     <section id="team">
         <div class="container">
@@ -742,7 +777,7 @@
         <h2>Ready to take control of your work habits?</h2>
         <p>Get yours today and start working smarter.</p>
         <button class="btn btn-primary" onclick="openOrder()">Order Now</button>
-        <a href="#" class="btn btn-secondary">View Live Demo</a>
+        <a href="#demo" class="btn btn-secondary">View Live Demo</a>
     </section>
 
     <!-- Order Modal -->
